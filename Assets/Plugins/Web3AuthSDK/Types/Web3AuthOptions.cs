@@ -77,12 +77,12 @@ public class Web3AuthOptions {
     public WalletServicesConfig? walletServicesConfig { get; set; }
     public MfaSettings? mfaSettings { get; set; } = null;
 
-    public const string AuthServiceVersion = "v11";
+    public const string AuthServiceVersion = "v12";
     /// <summary>
-    /// Auth v11 rehydrates wallet services with citadel sessionId + accessToken (wallet v6).
+    /// Auth rehydrates wallet services with citadel sessionId + accessToken (wallet v7).
     /// </summary>
-    public const string WalletServicesVersion = "v6";
-    public const string AuthDashboardVersion = "v11";
+    public const string WalletServicesVersion = "v7";
+    public const string AuthDashboardVersion = "v12";
     public const int DefaultSessionTime = 30 * 86400;
     private const string walletAccountConstant = "wallet/account";
 

@@ -39,12 +39,12 @@ Download [.unitypackage](https://github.com/Web3Auth/web3auth-unity-sdk/releases
 
 ![Json Dot Net Error](./Images/JsonDotNet%20Error.png)
 
-## Auth v11
+## Auth v12
 
-This SDK talks to Auth **v11** and Wallet Services **v6**.
+This SDK talks to Auth **v12** and Wallet Services **v7**.
 
-- Production and staging auth URLs use `/v11`. `TESTING` stays unversioned (`https://develop-auth.web3auth.io`).
-- Wallet URLs use `/v6` (`https://wallet.web3auth.io/v6`). Wallet launch sends citadel `sessionId`, `accessToken`, `refreshToken`, and `idToken`.
+- Production and staging auth URLs use `/v12`. `TESTING` stays unversioned (`https://develop-auth.web3auth.io`).
+- Wallet URLs use `/v7` (`https://wallet.web3auth.io/v7`). Wallet launch sends citadel `sessionId`, `accessToken`, `refreshToken`, and `idToken`.
 - Sessions are restored with citadel `POST /v1/auth/session`, not `session.web3auth.io/v2/store/get`. Login still stages its payload on the session-service storage URL.
 - `/start` includes `recordId` and `loginSource` (`web3auth-unity`).
 - `MFALevel` is `OPTIONAL`, `MANDATORY`, or `NONE`. The old `DEFAULT` value is removed.
