@@ -13,6 +13,7 @@ public class ExtraLoginOptions {
     public string ui_locales { get; set; }
     public string id_token { get; set; }
     public string access_token { get; set; }
+    public string flow_type { get; } = "code";
     public string id_token_hint { get; set; }
     public string login_hint { get; set; }
     public string acr_values { get; set; }
